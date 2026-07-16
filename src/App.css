@@ -1,0 +1,29 @@
+
+*{  
+   
+    box-sizing: border-box;
+    margin:0px;
+    border:0px;
+
+   
+}
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+.BigBox {
+  width: 800px;
+  height: 600px;
+  background-color: chartreuse;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+}
+
+.BigBox button{
+    background-color: bisque;
+    border: 2px solid black;
+}
