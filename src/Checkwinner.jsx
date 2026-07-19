@@ -1,6 +1,6 @@
 
 
- export default function Checkwinner(newBoard,setA,setB){
+ export default function Checkwinner(newBoard,setA,setB,setwinner){
     const win = [
   [0,1,2],
   [3,4,5],
@@ -18,10 +18,14 @@ for (const [a,b,c] of win) {
         newBoard[a] === newBoard[b] &&
         newBoard[b] === newBoard[c]
     ) {
-        if(newBoard[a] === "X")
+        if(newBoard[a] === "X"){
             setA(true);
-        else
+            setwinner("A");
+        }
+        else{
             setB(true);
+            setwinner("B");
+        }
     }
 }
 }
